@@ -1,0 +1,4 @@
+latitude,longitude,price,minimum_nights,number_of_reviews,reviews_per_month,calculated_host_listings_count,availability_365,neighbourhood_group,neighbourhood,predicted_room_type,confidence,timestamp
+40.816685,-73.94786500000001,150,2,12,1.2,1,160,Manhattan,Harlem,Entire home/apt,76.35,2026-07-24 05:40:08
+40.816685,-73.94786500000001,150,2,12,1.2,1,160,Manhattan,Harlem,Entire home/apt,76.35,2026-07-24 09:46:40
+40.816685,-73.94786500000001,150,2,12,1.2,1,160,Manhattan,Harlem,Entire home/apt,76.35,2026-07-24 12:27:13

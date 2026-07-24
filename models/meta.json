@@ -1,0 +1,55 @@
+{
+  "features_num": [
+    "latitude",
+    "longitude",
+    "price",
+    "minimum_nights",
+    "number_of_reviews",
+    "reviews_per_month",
+    "calculated_host_listings_count",
+    "availability_365"
+  ],
+  "features_cat": [
+    "neighbourhood_group",
+    "neighbourhood"
+  ],
+  "classes": [
+    "Entire home/apt",
+    "Private room",
+    "Shared room"
+  ],
+  "idx_shared_room": 2,
+  "seuil_shared_room": 0.5,
+  "top_neighbourhoods": [
+    "Williamsburg",
+    "Bedford-Stuyvesant",
+    "Harlem",
+    "Bushwick",
+    "Upper West Side",
+    "Hell's Kitchen",
+    "East Village",
+    "Upper East Side",
+    "Crown Heights",
+    "Midtown",
+    "East Harlem",
+    "Greenpoint",
+    "Chelsea",
+    "Lower East Side",
+    "Astoria",
+    "Washington Heights",
+    "West Village",
+    "Financial District",
+    "Flatbush",
+    "Clinton Hill",
+    "Long Island City",
+    "Prospect-Lefferts Gardens",
+    "Park Slope",
+    "East Flatbush",
+    "Fort Greene",
+    "Murray Hill",
+    "Kips Bay",
+    "Flushing",
+    "Ridgewood",
+    "Greenwich Village"
+  ]
+}

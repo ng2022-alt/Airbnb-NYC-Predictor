@@ -1,0 +1,14 @@
+# Force line endings to LF for cross-platform consistency
+* text=auto eol=lf
+
+# Notebooks : diff plus lisibles
+*.ipynb   text
+*.md      text
+*.py      text
+*.txt     text
+*.toml    text
+*.json    text
+
+# Fichiers binaires (pas de diff)
+*.pkl     binary
+*.csv     binary
